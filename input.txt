@@ -1,0 +1,28 @@
+https://codeforces.com/problemset/problem/4/D → DP
+https://codeforces.com/problemset/problem/414/B → DP + Módulo
+https://codeforces.com/problemset/problem/982/C → DFS
+https://codeforces.com/problemset/problem/231/C → Two Pointers
+https://codeforces.com/problemset/problem/1535/D -> Segment Tree
+https://codeforces.com/problemset/problem/1473/D -> Segment Tree
+Junto todo mejor:
+https://codeforces.com/problemset/problem/2169/B
+https://codeforces.com/problemset/problem/2143/B
+https://codeforces.com/contest/2169/problem/C
+→ Este es del mismo contest que el primero pero como un problema difícil me parece buena la idea para que aprendan
+https://codeforces.com/problemset/problem/1853/B
+https://codeforces.com/problemset/problem/1311/A
+https://codeforces.com/problemset/problem/302/B → Problema sencillo para ver binary
+https://codeforces.com/problemset/problem/1311/A
+Hay que ir viendo. Hay que ver qué tanto practicó en vacaciones jeje.
+Igual si no me falla la memoria creo que no sabía mucho de stl, así que hay que ver
+Voy buscando ahora que justo tengo tiempo y los voy pasando
+https://codeforces.com/problemset/problem/2169/B
+https://codeforces.com/problemset/problem/2143/B
+https://codeforces.com/contest/2169/problem/C
+Este es del mismo contest que el primero pero como un problema difícil me parece buena la idea para que aprendan
+https://codeforces.com/problemset/problem/1853/B
+https://codeforces.com/contest/2194/problem/D
+https://codeforces.com/gym/106387/problem/E
+https://codeforces.com/contest/2166/problem/A
+https://codeforces.com/contest/2166/problem/B
+
